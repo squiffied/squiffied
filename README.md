@@ -12,8 +12,6 @@ INTJ sp/so 5w6 514 ILI LFEV/FLEV idfk at this point
 
 ask before sending friend requests
 
-i'm usually whispering with my friend(s) and/or partner near spawn, we're all collectively a little shy though. be patient with us
-
 int and c+h whenever
 
 # $${\color{lightblue}I~LIKE\~THESE}$$
